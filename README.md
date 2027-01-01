@@ -68,17 +68,28 @@
         <img src="https://img.shields.io/github/v/release/NgocNam2006/infodev?style=flat-square&color=ff2a85&label=Release" alt="InfoDev release" />
         <img src="https://img.shields.io/github/stars/NgocNam2006/infodev?style=flat-square&color=00f0ff&label=Stars" alt="InfoDev stars" />
       </p>
-      <p>Ứng dụng kiểm tra thông số thiết bị Android Native (Kotlin &amp; Jetpack Compose) phong cách Dark Bento Telemetry — kiểm tra ROM/Bootloader, cảm biến &amp; 6 Widget.</p>
+      <p>Ứng dụng xem thông số thiết bị Android Native (Kotlin &amp; Jetpack Compose) phong cách Dark Bento Telemetry — kiểm tra ROM/Bootloader, cảm biến &amp; 6 Widget.</p>
       <p>🌐 <a href="https://ngocnam2006.github.io/infodev/"><b>Trang giới thiệu &amp; Tải APK</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🖥 <a href="https://github.com/NgocNam2006/monitorbox-lite">MonitorBox Lite</a> &amp; 🎨 <a href="https://github.com/NgocNam2006/Theme_VH">Theme HyperOS</a></h4>
+      <h4>🖥 <a href="https://github.com/NgocNam2006/monitorbox-lite">MonitorBox Lite</a></h4>
       <p>
-        <img src="https://img.shields.io/github/stars/NgocNam2006/monitorbox-lite?style=flat-square&color=00f0ff&label=MonitorBox" alt="MonitorBox stars" />
-        <img src="https://img.shields.io/github/stars/NgocNam2006/Theme_VH?style=flat-square&color=7c3aed&label=Theme_VH" alt="Theme_VH stars" />
+        <img src="https://img.shields.io/github/v/release/NgocNam2006/monitorbox-lite?style=flat-square&color=ff2a85&label=Release" alt="MonitorBox release" />
+        <img src="https://img.shields.io/github/stars/NgocNam2006/monitorbox-lite?style=flat-square&color=00f0ff&label=Stars" alt="MonitorBox stars" />
       </p>
-      <p><b>MonitorBox Lite:</b> Biến điện thoại thành màn hình phụ &amp; bảng điều khiển Windows PC qua Tailscale.<br/><b>Theme HyperOS:</b> Thư viện Theme Việt hóa &amp; kênh phát hành OTA cho Xiaomi HyperOS.</p>
-      <p>🌐 <a href="https://ngocnam2006.github.io/monitorbox-lite"><b>MonitorBox</b></a> &bull; <a href="https://ngocnam2006.github.io/Theme_VH/"><b>Theme VH</b></a></p>
+      <p>Biến màn hình điện thoại thành màn hình phụ &amp; bảng điều khiển hiệu năng cho Laptop/PC Windows qua Tailscale — theo dõi CPU/RAM, điều khiển media &amp; thời tiết.</p>
+      <p>🌐 <a href="https://ngocnam2006.github.io/monitorbox-lite"><b>Trang giới thiệu &amp; Tải APK</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h4>🎨 <a href="https://github.com/NgocNam2006/Theme_VH">Việt Hóa Theme HyperOS</a></h4>
+      <p>
+        <img src="https://img.shields.io/github/v/release/NgocNam2006/Theme_VH?style=flat-square&color=7c3aed&label=OTA" alt="Theme_VH release" />
+        <img src="https://img.shields.io/github/stars/NgocNam2006/Theme_VH?style=flat-square&color=00f0ff&label=Stars" alt="Theme_VH stars" />
+      </p>
+      <p>Thư viện Theme Việt hóa chính thức &amp; kênh phát hành OTA cho Xiaomi HyperOS — giữ nguyên thiết kế gốc với font chữ và ngôn ngữ tiếng Việt tinh gọn.</p>
+      <p>🌐 <a href="https://ngocnam2006.github.io/Theme_VH/"><b>Trang giới thiệu &amp; Tải Theme</b></a> &bull; 📂 <a href="https://github.com/NgocNam2006/Theme_VH"><b>Kho GitHub</b></a></p>
     </td>
   </tr>
 </table>
