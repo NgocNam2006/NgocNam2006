@@ -4,7 +4,13 @@
   <img src="./banner.svg" alt="Hồ Ngọc Nam (Tsuka) — Neo-Tokyo Cyber Banner" width="100%" />
 </a>
 
-<br/><br/>
+<br/>
+
+<a href="https://hongocnam.id.vn/">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=17&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=440&height=40&lines=Building+AI+Tools+on+Android+ARM64;100%25+Rust+Browser+%E2%80%A2+Kotlin+Compose;HyperOS+Themes+%E2%80%A2+Gia+Lai%2C+VN+%F0%9F%87%BB%F0%9F%87%B3" alt="Typing SVG" width="440" />
+</a>
+
+<br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=NgocNam2006&label=PROFILE%20VIEWS&color=ff2a85&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/NgocNam2006?label=FOLLOWERS&color=7C3AED&style=for-the-badge)
