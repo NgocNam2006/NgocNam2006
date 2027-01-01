@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080912"/>
+      <stop offset="55%" stop-color="#171130"/>
+      <stop offset="100%" stop-color="#280D29"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A85"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="18%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#FF2A85" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FF2A85" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="84%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="220" rx="20" fill="url(#bgGrad)"/>
+  <rect width="900" height="220" rx="20" fill="url(#glowPink)"/>
+  <rect width="900" height="220" rx="20" fill="url(#glowCyan)"/>
+  <rect x="1" y="1" width="898" height="218" rx="19" stroke="url(#neonLine)" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <g opacity="0.14" stroke="#00F0FF" stroke-width="0.7">
+    <line x1="0" y1="55" x2="900" y2="55"/>
+    <line x1="0" y1="110" x2="900" y2="110"/>
+    <line x1="0" y1="165" x2="900" y2="165"/>
+    <line x1="180" y1="0" x2="180" y2="220"/>
+    <line x1="450" y1="0" x2="450" y2="220"/>
+    <line x1="720" y1="0" x2="720" y2="220"/>
+  </g>
+
+  <text x="450" y="88" text-anchor="middle" fill="#EEF3FF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="0.5">
+    Hồ Ngọc Nam • Tsuka
+  </text>
+  <rect x="270" y="106" width="360" height="3" rx="1.5" fill="url(#neonLine)"/>
+  <text x="450" y="142" text-anchor="middle" fill="#00F0FF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0.4">
+    Android Modder  ✦  Rust &amp; Kotlin Dev  ✦  HyperOS Localization
+  </text>
+  <text x="450" y="174" text-anchor="middle" fill="#9AA7C7" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">
+    Gia Lai, Việt Nam 🇻🇳 (Bình Định cũ)  •  hongocnam.id.vn
+  </text>
+</svg>
