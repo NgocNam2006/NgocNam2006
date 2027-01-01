@@ -1,18 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080912,45:6D28D9,100:FF2A85&height=185&section=header&text=H%E1%BB%93%20Ng%E1%BB%8Dc%20Nam%20%E2%80%A2%20Tsuka&fontSize=38&fontColor=EEF3FF&fontAlignY=38&desc=Android%20Modder%20%E2%9C%A6%20Rust%20%26%20Kotlin%20Dev%20%E2%9C%A6%20HyperOS%20Localization%20%F0%9F%87%BB%F0%9F%87%B3&descAlignY=63&descSize=15&animation=fadeIn" width="100%" />
-
 <a href="https://hongocnam.id.vn/">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=19&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=660&lines=Building+AI+%26+Dev+tools+natively+on+Android+ARM64;100%25+Rust+Browser+%E2%80%A2+Kotlin+Compose+%E2%80%A2+HyperOS+Themes;Gia+Lai%2C+Vi%E1%BB%87t+Nam+%F0%9F%87%BB%F0%9F%87%B3+(B%C3%ACnh+%C4%90%E1%BB%8Bnh+c%C5%A9)" alt="Typing SVG" />
+  <img src="./banner.svg" alt="Hồ Ngọc Nam (Tsuka) — Neo-Tokyo Cyber Banner" width="100%" />
 </a>
 
-<br/>
+<br/><br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=NgocNam2006&label=PROFILE%20VIEWS&color=ff2a85&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/NgocNam2006?label=FOLLOWERS&color=7C3AED&style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/NgocNam2006?affiliations=OWNER&label=TOTAL%20STARS&color=00F0FF&style=for-the-badge)
 
-<br/><br/>
+<br/>
 
 [![Website](https://img.shields.io/badge/Website-hongocnam.id.vn-FF2A85?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hongocnam.id.vn/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ngocnam2006.github.io-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://ngocnam2006.github.io/)
@@ -109,8 +107,8 @@ website:   "https://hongocnam.id.vn/"
 ### 📈 Thống kê GitHub • GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NgocNam2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080912&title_color=FF2A85&icon_color=00F0FF&text_color=EEF3FF" height="168" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NgocNam2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=080912&title_color=00F0FF&text_color=EEF3FF" height="168" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NgocNam2006&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NgocNam2006&theme=tokyonight" alt="Repos per Language" />
   <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=NgocNam2006&theme=tokyonight&hide_border=true&background=080912&ring=FF2A85&fire=00F0FF&currStreakLabel=00F0FF&sideLabels=EEF3FF&dates=9AA7C7" alt="GitHub Streak" />
 </div>
