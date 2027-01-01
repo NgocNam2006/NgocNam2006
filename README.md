@@ -28,19 +28,13 @@
 
 <br/>
 
-### ⚡ `whoami` — Về bản thân
+### ✦ Về bản thân • About Me
 
-```yaml
-name:      "Hồ Ngọc Nam"
-nickname:  "Tsuka"
-birthday:  "26/11/2006"
-location:  "Gia Lai, Việt Nam 🇻🇳 (Bình Định cũ)"
-focus:
-  - "Android System Modding & Bare-Metal ARM64 Tooling"
-  - "100% Rust & Kotlin / Jetpack Compose Mobile Apps"
-  - "Xiaomi HyperOS Theme Localization & OTA Portals"
-website:   "https://hongocnam.id.vn/"
-```
+<div align="center">
+  <a href="https://hongocnam.id.vn/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1200&color=EEF3FF&center=true&vCenter=true&multiline=true&width=440&height=145&lines=%E2%9C%A6+H%E1%BB%93+Ng%E1%BB%8Dc+Nam+(Tsuka)+%E2%80%A2+26%2F11%2F2006;%F0%9F%93%8D+Gia+Lai%2C+Vi%E1%BB%87t+Nam+%F0%9F%87%BB%F0%9F%87%B3+(B%C3%ACnh+%C4%90%E1%BB%8Bnh+c%C5%A9);%F0%9F%9B%A0+Android+Modder+%E2%80%A2+Rust+%26+Kotlin+Dev;%F0%9F%8E%A8+HyperOS+Themes+%E2%80%A2+hongocnam.id.vn" alt="About Me Typing Animation" width="440" />
+  </a>
+</div>
 
 ---
 
