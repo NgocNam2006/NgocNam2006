@@ -32,6 +32,7 @@
 | Dự án | Công nghệ | Mô tả | Liên kết |
 | :--- | :--- | :--- | :--- |
 | **Antigravity Mod** (`agy_mod`) | `Java` • `JS` • `Android ARM64` | Môi trường lập trình AI tự trị native trên Android — Live Web Preview, Git Diff, App Manager, Device Optimizer & OTA | [Trang giới thiệu](https://ngocnam2006.github.io/agy_mod/) • [Repo](https://github.com/NgocNam2006/agy_mod) |
+| **FireBrowser** (`FireBrowser`) | `100% Rust` • `Android` | Trình duyệt web mã nguồn mở cho Android viết 100% bằng Rust (0% Kotlin/Java), giao diện Neo-Tokyo Cyber, dịch thuật & OTA | [Trang giới thiệu](https://ngocnam2006.github.io/FireBrowser/) • [Repo](https://github.com/NgocNam2006/FireBrowser) |
 | **InfoDev** (`infodev`) | `Kotlin` • `Jetpack Compose` | Theo dõi phần cứng, ROM/Bootloader chuyên sâu, cảm biến, pin, mạng & 6 Widget màn hình chính | [Trang giới thiệu](https://ngocnam2006.github.io/infodev/) • [Repo](https://github.com/NgocNam2006/infodev) |
 | **MonitorBox Lite** | `Kotlin` • `PC / Android` | Biến điện thoại thành màn hình phụ & bảng điều khiển hiệu năng cho Windows PC qua Tailscale | [Trang giới thiệu](https://ngocnam2006.github.io/monitorbox-lite) • [Repo](https://github.com/NgocNam2006/monitorbox-lite) |
 | **Việt Hóa Theme HyperOS** | `HyperOS` • `Web Portal` | Thư viện Theme Việt hóa chính thức và kênh phát hành OTA cho Xiaomi HyperOS | [Trang giới thiệu](https://ngocnam2006.github.io/Theme_VH/) • [Repo](https://github.com/NgocNam2006/Theme_VH) |
@@ -42,6 +43,7 @@
 
 <div align="center">
 
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
