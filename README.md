@@ -76,7 +76,7 @@
         <img src="https://img.shields.io/github/v/release/NgocNam2006/infodev?style=flat-square&color=ff2a85&label=Release" alt="InfoDev release" />
         <img src="https://img.shields.io/github/stars/NgocNam2006/infodev?style=flat-square&color=00f0ff&label=Stars" alt="InfoDev stars" />
       </p>
-      <p>Ứng dụng xem thông số thiết bị Android Native (Kotlin &amp; Jetpack Compose) phong cách Dark Bento Telemetry — kiểm tra ROM/Bootloader, cảm biến &amp; 6 Widget.</p>
+      <p>Ứng dụng giám sát phần cứng Android Native (Kotlin &amp; Compose) phong cách Dark Bento 2.0 — ROM/Bootloader TEE, Inspector Máy cũ 7 bước, Charging Curve Lab, Stress Test, Game Space &amp; 10 Widget.</p>
       <p>🌐 <a href="https://ngocnam2006.github.io/infodev/"><b>Trang giới thiệu &amp; Tải APK</b></a></p>
     </td>
     <td width="50%" valign="top">
